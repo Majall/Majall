@@ -5,7 +5,7 @@ Undergraduate IT Student | A passionate MERN Stack Devoloper.
 -------------------------------------------------------------
 
 * 🌍  I'm based in Sri Lanka
-* 🌐  Check out my portfolio: **[Majall.com](https://personal-portfolio-znd2-git-main-majalls-projects.vercel.app/)**
+* 🌐  Check out my portfolio: **[Majall.com]((https://personal-portfolio-znd2.vercel.app/))**
 * ✉️  You can contact me at [majaalmj7@gmail.com](mailto:majaalmj7@gmail.com)
 
 <div align="center">
